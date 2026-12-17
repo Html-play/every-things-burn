@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "everything_burns",
+  "version": "${version}",
+  "name": "Everything Burns",
+  "description": "Makes every registered block flammable like vanilla wooden planks.",
+  "authors": ["ChatGPT"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "de.example.everythingburns.EverythingBurns"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
